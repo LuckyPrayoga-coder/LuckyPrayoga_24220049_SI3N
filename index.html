@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Mahasiswa</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="grid-container">
+      <header class="header">
+        <h1>Royal Dashboard</h1>
+        <div class="search">
+          <input
+            type="text"
+            width="200px"
+            placeholder="Cari Kelas, Dokumen, Aktivitas, dll.."
+          />
+        </div>
+      </header>
+
+      <nav class="nav">
+        <br />
+        <button onclick="home()">Home</button>
+        <button onclick="mahasiswa()">Mahasiswa</button>
+        <button onclick="kelas()">Kelas</button>
+        <button onclick="aktivitas()">Aktivitas</button>
+        <button onclick="statistik()">Statistik</button>
+        <button onclick="dokumen()">Dokumen</button>
+        <button style="color: rgb(145, 255, 235)">Setting</button>
+        <button style="color: rgb(244, 167, 58)">Sign Out</button>
+      </nav>
+
+      <main class="main">
+        <div class="main-content">
+          <div class="welcome">
+            <h1>
+              Selamat Datang, <span id="nama">Nama Mahasiswa</span> <br />
+              Kelas <span id="kelas">SI-3X</span>
+            </h1>
+            <p>
+              Kamu Memiliki Statistik, 3 Progres Kelas, 4 Aktivitas Selanjutnya
+              dan 3 Lampiran <br />
+              Dokumen yang ada pada aplikasi ini
+            </p>
+          </div>
+          <div class="gambar">
+            <img src="LuckyPrayoga.jpeg" alt="" />
+          </div>
+        </div>
+      </main>
+
+      <aside class="aside" id="statistik-area">
+        <h3>Statistik Mahasiswa</h3>
+        <img src="Chart.svg" alt="" />
+      </aside>
+
+      <section class="section1" id="progress-area">
+        <h3>Progress Kelas</h3>
+
+        <div class="box-progress">
+          <h4>Matakuliah A</h4>
+          <p>78 Pendaftar</p>
+        </div>
+
+        <div class="box-progress">
+          <h4>Matakuliah B</h4>
+          <p>30 Pendaftar</p>
+        </div>
+        <div class="box-progress">
+          <h4>Matakuliah C</h4>
+          <p>40 Pendaftar</p>
+        </div>
+        <div class="box-progress">
+          <h4>Matakuliah D</h4>
+          <p>10 Pendaftar</p>
+        </div>
+      </section>
+
+      <section class="section2" id="activity-area">
+        <h3>Aktivitas Selanjutnya</h3>
+        <div class="box-activity">
+          <h4>Perkuliahan Daring 1</h4>
+          <p>Senin, 15 Januari 2025</p>
+        </div>
+
+        <div class="box-activity">
+          <h4>Perkuliahan Daring 1</h4>
+          <p>Selasa, 15 Februari 2025</p>
+        </div>
+        <div class="box-activity">
+          <h4>Perkuliahan Daring 1</h4>
+          <p>Rabu, 15 Maret 2025</p>
+        </div>
+        <div class="box-activity">
+          <h4>Perkuliahan Daring 1</h4>
+          <p>Kamis, 15 April 2025</p>
+        </div>
+      </section>
+
+      <footer class="footer" id="lampiran-area">
+        <h3>Lampiran</h3>
+
+        <div class="lampiran-box">
+          <p>
+            <span class="lampiran-title">Lampiran Dokumen 1</span> -
+            <span class="lampiran-desc"
+              >Matakuliah A | Tugas Bersama Perkuliahan Daring</span
+            >
+            | <a href="#" class="lampiran-link">Lihat Dokumen</a>
+          </p>
+        </div>
+
+        <div class="lampiran-box">
+          <p>
+            <span class="lampiran-title">Lampiran Dokumen 2</span> -
+            <span class="lampiran-desc"
+              >Matakuliah B | Tugas Bersama Perkuliahan Daring</span
+            >
+            | <a href="#" class="lampiran-link">Lihat Dokumen</a>
+          </p>
+        </div>
+
+        <div class="lampiran-box">
+          <p>
+            <span class="lampiran-title">Lampiran Dokumen 3</span> -
+            <span class="lampiran-desc"
+              >Matakuliah C | Tugas Bersama Perkuliahan Daring</span
+            >
+            | <a href="#" class="lampiran-link">Lihat Dokumen</a>
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
